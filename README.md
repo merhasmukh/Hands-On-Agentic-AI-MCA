@@ -38,9 +38,51 @@ This repository contains the syllabus and hands-on implementations for the Hands
 | **4.4 Responsible AI & Governance** | 2 | Bias mitigation, explainability, ISO/IEC 42001, NIST AI RMF, accountability |
 | **4.5 Applications & Future Directions** | 2 | Cross-domain case studies (education, healthcare, finance, legal) — run as student seminar presentations |
 
+## Hands-On Labs Summary
+
+| Unit | Lab File | Topic |
+|------|----------|-------|
+| 1 | `1_intelligent_agents.py` | Simple Reflex & Model-Based Agents |
+| 1 | `2_llm_basics.py` | LLM Client, Temperature, Persona |
+| 1 | `3_prompt_engineering.py` | Zero-shot, Few-shot, Chain-of-Thought |
+| 1 | `4_fine_tuning.py` ⭐ | LoRA Intuition + Gemini Fine-Tuning API |
+| 2 | `1_react_agent.py` | ReAct Loop from Scratch |
+| 2 | `2_memory_and_rag.py` | Manual Embeddings & Cosine Similarity |
+| 2 | `2b_chromadb_rag.py` ⭐ | ChromaDB Vector Database + Full RAG Pipeline |
+| 2 | `3_tool_calling.py` | Function Calling with Gemini |
+| 2 | `4_mcp_tool_server.py` ⭐ | Model Context Protocol (MCP) Server & Client |
+| 3 | `1_langchain_basics.py` | LangChain LCEL (Prompt → Model → Parser) |
+| 3 | `2_langgraph_workflow.py` | LangGraph DAG with Conditional Routing |
+| 3 | `3_multi_agent_critic.py` | Generator-Critic Multi-Agent Pattern |
+| 3 | `4_multimodal_agent.py` | Vision-Language Model Agent |
+| 4 | `1_llm_as_judge.py` | LLM-as-Judge Evaluation |
+| 4 | `2_prompt_injection_guardrails.py` | Prompt Injection & Input Guardrails |
+| 4 | `3_safety_settings.py` | API-Level Safety Settings |
+| 4 | `4_agent_deployment.py` ⭐ | FastAPI Deployment (Local → Cloud) |
+
+*⭐ = New labs added to fill identified course gaps*
+
+---
+
+## Capstone Project
+
+The [capstone/](./capstone/) folder contains the **final integrative project** for the course.
+
+Students pick a real-world domain (Education, Healthcare, Legal, Finance, or HR) and build an end-to-end AI agent that combines:
+- 📚 RAG memory with ChromaDB (≥10 domain documents)
+- 🔧 At least 2 functional tools
+- 🔀 LangGraph workflow (≥3 nodes with conditional routing)
+- ⚖️ LLM-as-Judge evaluation (≥5 test cases)
+- 🌐 FastAPI deployment endpoint
+
+See [`capstone/README.md`](./capstone/README.md) for the full spec, rubric, and timeline.
+
+---
+
 ## Methodology Highlights
 
 - **Streamlined Content:** Consolidated repetitive topics to provide deeper focus on core concepts.
 - **In-Depth Frameworks:** LangChain and LangGraph are covered in depth, while other frameworks (CrewAI, AutoGen, Semantic Kernel) are discussed comparatively.
-- **Enterprise Ready:** Covers LLMOps, AgentOps, and Responsible AI Governance in Unit 4.
-- **Hands-On Approach:** Theoretical concepts seamlessly translate into practical implementations in the labs.
+- **Enterprise Ready:** Covers LLMOps, AgentOps, Responsible AI Governance, and agent deployment in Unit 4.
+- **Hands-On Approach:** Theoretical concepts seamlessly translate into 17 practical lab implementations.
+- **Future-Ready Additions:** Fine-tuning (LoRA), ChromaDB vector store, MCP protocol, and FastAPI deployment bridge the gap between classroom and industry.

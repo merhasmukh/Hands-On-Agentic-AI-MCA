@@ -3,7 +3,7 @@
 This directory contains Python scripts designed for instructors to demonstrate core concepts of Unit 1, and for students to experiment with. 
 
 ## Prerequisites
-To run the LLM scripts (2 and 3), you need to install the `google-genai` package and set up an API key.
+To run all Unit 1 scripts, install the `google-genai` package and set up an API key.
 
 ```bash
 pip install google-genai
@@ -28,7 +28,14 @@ export GEMINI_API_KEY="your-gemini-api-key"
 - **What it does:** Provides concrete examples of **Zero-shot**, **Few-shot**, and **Chain-of-Thought** prompting strategies.
 - **Teaching tip:** For the Chain-of-Thought example, show how complex logic puzzles fail with standard prompting but succeed when you append "Think step by step."
 
+### `4_fine_tuning.py`
+**Covers:** 1.3 Large Language Models — Fine-Tuning
+- **What it does:** Explains **LoRA (Low-Rank Adaptation)** intuition, then demonstrates the full Gemini fine-tuning API workflow: preparing training data, submitting a tuning job, monitoring progress, and comparing the base model vs. the fine-tuned model side by side.
+- **Default mode:** Runs in **simulation mode** (no API call, no cost) so students can understand the workflow. Set `actually_tune=True` to submit a real job.
+- **Teaching tip:** Emphasise *when* to fine-tune vs. prompt engineer (use the table in the file header). Fine-tuning is not always better — it's a trade-off between cost and consistency.
+
 ## Instructions for Students
 1. Review the code in each file to understand the logic and API usage.
 2. Run the scripts using your terminal, for example: `python 1_intelligent_agents.py`
 3. Modify the prompts, parameters, and agent code to observe how the behavior of the agents and models change.
+4. For `4_fine_tuning.py`, first run in simulation mode, then (with instructor guidance) try a real tuning job using `actually_tune=True`.
